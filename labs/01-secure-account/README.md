@@ -20,7 +20,7 @@ Set up a new AWS account so that it is safe to practise in.
 5. Added MFA to the IAM user.
 
 ## What broke and how I fixed it
-- (Add one real example. For instance: I picked the wrong AdministratorAccess policy name and had to search for the exact name.)
+- The policy search returned several look-alike AdministratorAccess names. I picked the exact "AdministratorAccess" policy, not the Amplify, Elastic Beanstalk or Audit Manager variants, which only grant admin on one service.
 
 ## Security notes
 - The root user is no longer used for daily work.
@@ -29,4 +29,6 @@ Set up a new AWS account so that it is safe to practise in.
 
 ## What I learned
 - The root user and an IAM admin user are different things, and daily work should never use root.
-- (Add two sentences in your own words.)
+- Why root and IAM users are different
+- Creating separate MFAs
+- Basic Github commands and interactions using the Terminal
